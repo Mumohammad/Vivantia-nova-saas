@@ -1,7 +1,6 @@
 import { useState } from "react";
 import brandMark from "../client/static/logo.svg";
-import { Link as WaspLink, routes } from "wasp/client/router";
-import { ArrowUpRight, Menu, X, Globe2, Truck, HardHat, HeartPulse, FileText, ShieldCheck, Network, ChevronDown } from "lucide-react";
+import { ArrowUpRight, Menu, X, Globe2, Truck, HardHat, HeartPulse, FileText } from "lucide-react";
 
 type Language = "en" | "ar";
 
