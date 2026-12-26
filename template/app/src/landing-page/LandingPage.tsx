@@ -1,4 +1,5 @@
 import { useState } from "react";
+import brandMark from "../client/static/logo.svg";
 import { Link as WaspLink, routes } from "wasp/client/router";
 import { ArrowUpRight, Menu, X, Globe2, Truck, HardHat, HeartPulse, FileText, ShieldCheck, Network, ChevronDown } from "lucide-react";
 
@@ -100,7 +101,7 @@ export function LandingPage() {
         <div className="mx-auto flex h-[82px] max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-14">
           <a href="#top" className="flex items-center gap-3" aria-label="VIVANTIA NOVA home">
             <div className="vn-mark flex h-11 w-11 items-center justify-center rounded-xl border border-[#c6a15b]/40 bg-[#0a382a] text-[#d8b66e]">
-              <Network size={23} strokeWidth={1.5} />
+              <img src={brandMark} alt="" className="h-9 w-9 object-contain" />
             </div>
             <span className="flex flex-col leading-none">
               <strong className="text-[15px] font-semibold tracking-[.19em] text-[#123a2b]">VIVANTIA</strong>
@@ -143,7 +144,7 @@ export function LandingPage() {
               <div className="absolute inset-24 rounded-full border border-dashed border-[#d5b36c]/30"/>
               <div className="absolute h-[68%] w-[68%] rotate-45 rounded-[34%] border border-[#d5b36c]/30"/>
               <div className="relative flex h-52 w-52 rotate-45 items-center justify-center rounded-[2.5rem] border border-[#d5b36c]/50 bg-gradient-to-br from-[#174a38] to-[#09281e] shadow-[0_30px_100px_rgba(0,0,0,.28)]">
-                <div className="-rotate-45 text-center"><Network size={72} strokeWidth={0.8} className="mx-auto text-[#d8b66e]"/><div className="mt-4 text-[10px] tracking-[.34em] text-[#e6d5ae]">NEXUS / NOVA</div></div>
+                <div className="-rotate-45 text-center"><img src={brandMark} alt="VIVANTIA NOVA emblem" className="mx-auto h-20 w-20 object-contain"/><div className="mt-4 text-[10px] tracking-[.34em] text-[#e6d5ae]">NEXUS / NOVA</div></div>
               </div>
               <span className="absolute right-0 top-16 text-[9px] tracking-[.25em] text-[#b8c5ba]">VISION / 01</span>
               <span className="absolute bottom-14 left-0 text-[9px] tracking-[.25em] text-[#b8c5ba]">CONNECTED BY DESIGN</span>
