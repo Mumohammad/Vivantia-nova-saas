@@ -330,3 +330,13 @@
 .apexcharts-xaxistooltip-bottom:before {
   @apply dark:border-b-muted!;
 }
+
+/* VIVANTIA NOVA corporate identity */
+.vn-site { font-family: Inter, "Noto Sans Arabic", "Segoe UI", sans-serif; }
+.vn-site a:focus-visible,.vn-site button:focus-visible { outline: 2px solid #c6a15b; outline-offset: 4px; }
+.vn-hero-grid { background-image: linear-gradient(rgba(215,183,112,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(215,183,112,.08) 1px,transparent 1px); background-size: 68px 68px; mask-image: linear-gradient(to right,black,transparent 88%); }
+.vn-gold-text { background: linear-gradient(105deg,#f0d99e 10%,#c6a15b 65%,#f0d99e); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.vn-kicker { color:#a78649; font-size:10px; font-weight:700; letter-spacing:.28em; text-transform:uppercase; }
+.vn-kicker-dark { color:#d5b36c; }
+.vn-contact { background-image: radial-gradient(circle at 92% 12%,rgba(198,161,91,.16),transparent 28%); }
+@media (prefers-reduced-motion: reduce) { .vn-site *, .vn-site *::before, .vn-site *::after { scroll-behavior:auto!important; transition-duration:.01ms!important; animation-duration:.01ms!important; } }
