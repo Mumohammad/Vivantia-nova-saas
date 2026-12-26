@@ -1,6 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
-<g fill="#D8B56D">
-<path d="M104 160 492 354 385 405 207 405Z"/>
-<path d="M238 454 922 160 453 564 327 564Z"/>
-<path d="M365 631 922 160 503 864 430 716Z"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none" role="img" aria-labelledby="title">
+  <title id="title">VIVANTIA NOVA emblem</title>
+  <defs>
+    <linearGradient id="champagne-gold" x1="102" y1="162" x2="921" y2="862" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F5D58A"/>
+      <stop offset="0.52" stop-color="#D8B56D"/>
+      <stop offset="1" stop-color="#C99A4E"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#champagne-gold)">
+    <path d="M921 162 362 411 240 412 327 561 409 563 911 172 428 632 367 633 502 861Z"/>
+    <path d="M102 163 208 353 348 353 443 319Z"/>
+  </g>
+</svg>
